@@ -184,7 +184,7 @@ const wear=[
  ['cap-n','Chow Down','cap','Navy','cap-navy-front-891x1024.webp'],
  ['cap-b','Chow Down','cap','Burgundy','cap-burgundy-front-891x1024.webp']
 ].map(([id,n,k,c,f])=>({id,n:`${n} ${k}, ${c.toLowerCase()}`,p:{tee:399,hoodie:899,cap:295}[k],s:k!=='cap',w:1,a:`<div class="pic">${wearArt(k,c)}${DEMO?'':`<img src="${PHOTO+f}" alt="" onload="this.previousElementSibling.remove()" onerror="this.remove()">`}</div>`}));
-const tills=[1,2,3,4].map(n=>({k:'food'+n,n:'Food till '+n,m:food})).concat([{k:'wear',n:'RP Knead till',m:wear}]);
+const tills=[1,2,3,4].map(n=>({k:'food'+n,n:'Food till '+n,m:food})).concat([{k:'wear',n:'RP Knead till 1',m:wear},{k:'wear2',n:'RP Knead till 2',m:wear}]);
 const KEY=DEMO?'makarapa-till-v3':'makarapa-till-live';
 const fresh0=()=>({float:'',counted:'',cart:{},sales:[]});
 // a cart or sale line is keyed by item id, or item id|size
